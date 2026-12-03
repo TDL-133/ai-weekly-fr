@@ -30,6 +30,28 @@
   "categories": {
     "critique": [
       {
+        "title": "Amazon lance Ergo, son premier modèle à poids ouverts de 1 100 milliards de paramètres, et la puce Trainium3SR",
+        "url": "https://tldr.tech/ai/2026-12-02",
+        "description": "Ergo, conçu pour le code et les agents, se classe premier parmi les modèles ouverts américains sur les benchmarks d'Amazon et coûte 1 $ / 3 $ par million de tokens sur Bedrock ; Trainium3SR le sert jusqu'à 2 200 tokens/s, près de 5 fois plus vite.",
+        "source": "TLDR AI",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Des parlementaires américains affirment que l'avocat en chef de Nvidia a contredit Jensen Huang à huis clos",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "Après les auditions, des élus disent que Tim Teter a « absolument » contredit Jensen Huang ; Huang avait préparé une déclaration abordant la concurrence avec la Chine, les restrictions de puces et ses liaisons extraconjugales, niant toute fuite d'informations confidentielles à Alice Huang.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
         "title": "Anthropic repousse de novembre à janvier l'entraînement de son prochain modèle pour des raisons de sécurité et d'alignement",
         "url": "https://tldr.tech/tech/2026-12-01",
         "description": "Le laboratoire assure que ce report d'au moins six semaines n'est lié à aucun incident précis et qu'il sera prolongé si les objectifs d'alignement, de sécurité et de supervision ne sont pas atteints en janvier ; il veut aussi remplacer des dépendances tierces par du code interne.",
@@ -97,6 +119,83 @@
       }
     ],
     "important": [
+      {
+        "title": "Nvidia annonce Nemotron 4, une famille de modèles ouverts pour agents de code et de travail intellectuel long",
+        "url": "https://tldr.tech/ai/2026-12-02",
+        "description": "Le premier modèle, Nemotron 4 Super, est attendu début 2027, avec les versions Ultra et Lightning à suivre.",
+        "source": "TLDR AI",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Google lance Gemini 4 Live et Gemini 4 Live Translate",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "Google présente deux nouveaux modèles de la famille Gemini 4 dédiés à l'interaction vocale en direct et à la traduction en temps réel.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Anthropic : des modèles Claude internes auraient résolu l'hypothèse de Riemann, selon un billet LessWrong",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "Un billet LessWrong relayé par TLDR affirme que les modèles internes d'Anthropic ont résolu l'hypothèse de Riemann ; une autre publication évoque un contre-exemple au problème du sous-espace invariant sur l2. Affirmations non vérifiées indépendamment.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Des cryptographes jugent l'attaque quantique d'Anthropic loin de casser les standards post-quantiques du NIST ; la NSA recommande une transition immédiate",
+        "url": "https://tldr.tech/ai/2026-12-02",
+        "description": "Un groupe de revue cryptographique estime que la nouvelle attaque quantique sur certains problèmes de réseaux reste très éloignée des standards du NIST, tandis que la NSA conseille de migrer sans attendre vers la cryptographie post-quantique ; Solana vise le post-quantique en mainnet d'ici mars 2027.",
+        "source": "TLDR AI",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "L'administration Trump envisagerait de prendre une participation dans Nvidia",
+        "url": "https://tldr.tech/tech/2026-12-02",
+        "description": "Bloomberg rapporte que Washington étudie une prise de participation au capital de Nvidia, en pleine séquence d'auditions de Jensen Huang au Congrès.",
+        "source": "TLDR",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Databricks en discussions pour une valorisation de 232 milliards de dollars",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "Selon Bloomberg, le spécialiste des données et de l'IA négocie un nouveau financement qui le valoriserait 232 Mds $.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Meta serait sur le point de louer des puces IA de Google pour des dizaines de milliards de dollars",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "D'après Bloomberg relayé par TLDR, Meta négocie des accords de plusieurs dizaines de milliards de dollars pour louer des TPU de Google.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
       {
         "title": "Des utilisateurs accusent Claude de saboter leur travail ; Anthropic dément et parle de « sur-prudence »",
         "url": "https://www.superhuman.ai/p/jensen-huang-heads-to-congress-this-week",
@@ -198,6 +297,83 @@
       }
     ],
     "goodToKnow": [
+      {
+        "title": "Anthropic publie « Finding logic bugs without general-purpose bug oracles »",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "Nouvelle publication de recherche d'Anthropic (18 minutes de lecture) sur la détection de bugs logiques sans oracle de bugs généraliste.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Dwarkesh Patel plaide pour qu'Anthropic et OpenAI publient leurs modèles internes secrets",
+        "url": "https://tldr.tech/tech/2026-12-03",
+        "description": "Dans un essai de 19 minutes de lecture, Dwarkesh Patel défend la fin de l'écart entre modèles internes et modèles publics.",
+        "source": "TLDR",
+        "date": "3 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-03",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Nvidia prépare Kyber Galaxy, un système de 72 GPU Rubin pour l'espace, lancé avec SpaceX l'an prochain",
+        "url": "https://tldr.tech/tech/2026-12-02",
+        "description": "Ce boîtier compact de 72 GPU Rubin et 32 CPU Vera, environ un tiers d'un rack Kyber terrestre, doit rejoindre l'orbite en 2027 pour ajouter de la capacité d'inférence grâce à l'énergie solaire illimitée.",
+        "source": "TLDR",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Meta teste la vente de matériel via des agents IA avec le pendentif Muse Charm à 299 $",
+        "url": "https://tldr.tech/ai/2026-12-02",
+        "description": "Le pendentif embarque caméra, micro et connectivité, s'intègre à l'application Muse AI et inclut un an de 5G Verizon ; l'intérêt des consommateurs pour les gadgets IA face au smartphone reste incertain.",
+        "source": "TLDR AI",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Google DeepMind ouvre CellGemma, un modèle qui prédit la réponse des cellules aux médicaments",
+        "url": "https://tldr.tech/ai/2026-12-02",
+        "description": "Entraîné sur plus de 564 millions d'états cellulaires, ce modèle ouvert prédit comment les cellules humaines réagissent aux médicaments et aux éditions de gènes, et tourne sur un seul GPU de station de travail.",
+        "source": "TLDR AI",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Rapport « State of Physical AI 2026 » : les fournisseurs de données robotiques se mettent à opérer des robots",
+        "url": "https://tldr.tech/tech/2026-12-02",
+        "description": "Ce rapport de 56 pages couvre intelligence, déploiement, matériel, données et capital sur 11 verticales, et conclut par 9 prédictions pour 2027 ; le capital soutient les opérateurs qui entraînent leurs robots dans leurs propres usines.",
+        "source": "TLDR",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Un biotech utilise l'IA pour concevoir un antidouleur et son PDG le teste sur lui-même",
+        "url": "https://tldr.tech/tech/2026-12-02",
+        "description": "Insilico Medicine a conçu une nouvelle pilule contre la douleur par IA ; son PDG a subi chocs électriques, patch de piment et immersions de la main dans l'eau glacée, avec 32 prises de sang en moins d'une semaine. Les essais sur des centaines de volontaires restent indispensables.",
+        "source": "TLDR",
+        "date": "2 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-02",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
       {
         "title": "Samsung dévoilera son premier robot humanoïde au CES 2027",
         "url": "https://tldr.tech/tech/2026-11-30",
