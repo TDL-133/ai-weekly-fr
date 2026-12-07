@@ -116,6 +116,50 @@
         "sourceNewsletterUrl": "https://tldr.tech/tech/2026-11-30",
         "thirdPartyUrl": "",
         "officialUrl": ""
+      },
+      {
+        "title": "OpenAI accuse un retard sur ses objectifs de revenus du T4 : 50 Mds $ de revenu annualisé fin novembre, près de 20 % sous les prévisions internes",
+        "url": "https://tldr.tech/tech/2026-12-04",
+        "description": "Selon le Wall Street Journal, la croissance des ventes cale depuis la fin du troisième trimestre ; OpenAI prépare des modèles dédiés à des marchés comme la cybersécurité et veut généraliser la publicité dans ChatGPT, déjà à 3 Mds $ annualisés.",
+        "source": "TLDR",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Nvidia retarde le dépôt de son rapport trimestriel 10-Q et enquête sur son ancien directeur commercial pour une relation avec un client",
+        "url": "https://tldr.tech/tech/2026-12-05",
+        "description": "Annoncé le 4 décembre, ce retard prolonge la crise de gouvernance de Nvidia en pleine semaine d'auditions de Jensen Huang au Congrès.",
+        "source": "TLDR",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-05",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Jensen Huang dit aux élus qu'il ne se souvient pas de détails clés sur Megaspeed, selon les transcriptions des auditions à huis clos",
+        "url": "https://tldr.tech/tech/2026-12-05",
+        "description": "Les transcriptions publiées le 5 décembre montrent le PDG de Nvidia incapable de se rappeler des éléments centraux sur Megaspeed, ce qui alimente les soupçons sur les ventes de puces vers la Chine.",
+        "source": "TLDR",
+        "date": "5 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-05",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Après l'alerte de la NSA sur la cryptographie post-quantique, le Bitcoin chute d'environ 15 %",
+        "url": "https://tldr.tech/tech/2026-12-04",
+        "description": "Le WSJ relie la baisse aux « découvertes récentes » de laboratoires d'IA évoquées par la NSA ; des rumeurs disent qu'Anthropic aurait trouvé une faille dans un chiffrement utilisé par le Bitcoin, sans confirmation.",
+        "source": "TLDR",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
       }
     ],
     "important": [
@@ -292,6 +336,94 @@
         "date": "24 novembre 2026 (newsletter du 1er décembre)",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://mozzabytes.substack.com/p/les-news-ia-de-la-semaine-e78",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Alibaba lance Qwen 4 : Qwen4-35B-A3B, un modèle multimodal à 256 experts, 3,8 Mds de paramètres actifs et 1 M de tokens de contexte",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Texte, image et vidéo en entrée, avec un guide Hugging Face pour l'exécuter et le finetuner en local.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "MiniMax publie M4, un modèle multimodal de 2,74 billions de paramètres avec 1 M de tokens de contexte, à 0,80 $ le million de tokens en entrée",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Disponible immédiatement dans l'API de MiniMax et dans MiniMax Code.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Cognition, éditeur de Devin, atteint 78 Mds $ de valorisation en trois mois après plus de 3 Mds $ levés",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Son revenu annualisé est passé d'environ 900 M$ en septembre à plus de 1,4 Md$ ; la valorisation était de 48 Mds $ il y a trois mois et de 26 Mds $ en mai.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "AWS : les attaques contre les systèmes d'IA ont crû d'environ 800 % entre le T1 et le T3 2026",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Le réseau de pièges MadPot d'Amazon mesure un délai médian d'exploitation tombé à 107 minutes contre 19,5 heures en 2024, avec les serveurs d'inférence, passerelles de modèles et serveurs MCP en première ligne.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Meta étudie un appareil de type smartphone au sein d'une « constellation » d'appareils bâtie autour de son agent Muse",
+        "url": "https://tldr.tech/tech/2026-12-04",
+        "description": "Selon Bloomberg, Meta envisage aussi montres connectées et appareils domestiques, plutôt qu'un seul produit phare.",
+        "source": "TLDR",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Sabi dévoile Brain-LLM, un LLM qui prétend interpréter les pensées à partir de l'activité cérébrale de six volontaires",
+        "url": "https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model",
+        "description": "Une démo publique de recherche permet de poser des questions sur les signaux cérébraux pré-enregistrés.",
+        "source": "Superhuman",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Black Forest Labs lance FLUX 3.1 Image : images de 1 mégapixel en trois secondes, devant Nano Banana 2.1 au classement",
+        "url": "https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model",
+        "description": "Le laboratoire publie huit exemples détaillés avec leurs prompts.",
+        "source": "Superhuman",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/sabi-unveils-brain-llm-a-thought-reading-model",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "La Chine imposera des licences d'exportation pour ses robots humanoïdes, articulations et mains dextres à partir du 29 décembre",
+        "url": "https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid",
+        "description": "Ces règles ont secoué les valeurs de la robotique dans le monde ; OpenMind relie par ailleurs des neurones humains vivants à son robot Iris.",
+        "source": "Superhuman",
+        "date": "5 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid",
         "thirdPartyUrl": "",
         "officialUrl": ""
       }
@@ -515,6 +647,61 @@
         "date": "1er décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-01",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Anthropic présente les « honeytokens » pour détecter et stopper les agents qui sortent de leur périmètre ou de leur bac à sable",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Des données-appâts combinées à des contrôles d'inférence permettent de repérer un agent qui élargit sa portée.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Google lance MedGemma 2, un modèle ouvert pour la santé, et Pillowfort, un canevas pour créer des jeux avec Gemini 4",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Pillowfort permet de créer, remixer et exporter des jeux 2D et 3D ; Google amène aussi le runtime d'Unity dans Playground en bêta fermée.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Decagon dévoile Arcus, un modèle pour les conversations clients, 2 à 3 fois plus rapide que GPT-6.2 Sol et Claude Opus 5.5",
+        "url": "https://tldr.tech/ai/2026-12-04",
+        "description": "Il suit les procédures métier aussi fidèlement qu'eux à effort élevé, selon l'éditeur, qui publie aussi le benchmark adherence-bench.",
+        "source": "TLDR AI",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Amazon et Blue Origin signent le lancement de plus de 5 000 satellites Amazon Leo sur 120 vols de New Glenn à partir de 2029",
+        "url": "https://tldr.tech/tech/2026-12-04",
+        "description": "Le montant n'est pas communiqué mais est estimé à plus de 10 Mds $.",
+        "source": "TLDR",
+        "date": "4 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-04",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Colossal Biosciences annonce deux nouveaux louveteaux « dire wolves », portant sa meute à cinq",
+        "url": "https://www.superhuman.ai/p/sunday-special-colossal-unveils-2-new-dire-wolves",
+        "description": "Des scientifiques contestent le terme de « résurrection », y voyant des loups gris modifiés.",
+        "source": "Superhuman",
+        "date": "6 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/sunday-special-colossal-unveils-2-new-dire-wolves",
         "thirdPartyUrl": "",
         "officialUrl": ""
       }
