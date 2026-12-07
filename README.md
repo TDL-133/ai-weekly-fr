@@ -4,9 +4,9 @@ Newsletter hebdomadaire des actualités IA en français, conçue par Dagorsey & 
 
 ## 📰 Dernière édition
 
-**Période :** 16 - 22 novembre 2026
+**Période :** 30 novembre - 6 décembre 2026
 
-[Voir la newsletter](./dist/archive/AI_Weekly_2026-11-16_to_2026-11-22.html)
+[Voir la newsletter](./dist/archive/AI_Weekly_2026-11-30_to_2026-12-06.html)
 
 ## 📊 Contenu
 
@@ -99,6 +99,9 @@ Cette newsletter est générée avec l'aide de Claude (Anthropic) et conçue pou
 
 ## 🛠️ Mises à jour récentes
 
+- **7 décembre 2026** : édition finale pour la période du 30 novembre au 6 décembre 2026, avec 60 actualités incluant les nouveautés des 4 au 6 décembre : retard d'OpenAI sur ses objectifs de revenus (50 Mds $ annualisés), report du 10-Q de Nvidia et auditions de Jensen Huang (Megaspeed), chute du Bitcoin après l'alerte de la NSA, Qwen 4 et MiniMax M4, Cognition à 78 Mds $, FLUX 3.1 Image, Brain-LLM de Sabi, licences d'exportation chinoises sur les robots humanoïdes et honeytokens d'Anthropic. Sources : TLDR, TLDR AI et Superhuman (Alpha Signal sans lien public exploitable, Upmynt et Mozza Bytes sans nouveau numéro).
+- **3 décembre 2026** : édition mise à jour pour la période du 30 novembre au 6 décembre 2026, avec 44 actualités incluant les nouveautés des 2 au 3 décembre : Amazon Ergo (modèle ouvert de 1,1 Md de paramètres) et Trainium3SR, Nemotron 4 de Nvidia, Gemini 4 Live, contradiction entre l'avocat de Nvidia et Jensen Huang devant le Congrès, avis de la NSA sur la transition post-quantique, Meta et les TPU de Google, valorisation de Databricks à 232 Mds $ et Kyber Galaxy de Nvidia dans l'espace. Sources : TLDR et TLDR AI (Superhuman, Upmynt, Mozza Bytes et Alpha Signal sans nouveau numéro accessible).
+- **1er décembre 2026** : première édition de la période du 30 novembre au 6 décembre 2026, avec 28 actualités des 30 novembre au 1er décembre couvrant 6 sources actives (TLDR, TLDR AI, Superhuman, Upmynt, Mozza Bytes, Alpha Signal), à compléter en cours de semaine. Semaine démarrée avec le report à janvier de l'entraînement du prochain modèle d'Anthropic, les essais d'Amodei et d'Altman sur le rythme du frontier, la faille théorique post-quantique trouvée par Claude, les auditions de Jensen Huang au Congrès, la contre-plainte d'OpenAI contre Apple, Truffle One et Bel-0, le premier LLM chiffré.
 - **23 novembre 2026** : édition finale pour la période du 16 au 22 novembre 2026, avec 53 actualités incluant les nouveautés des 19 au 20 novembre : conception de puces par les modèles d'OpenAI (−10 à 13 % de surface), agents d'OpenAI bouclant près de la moitié des tâches de recherche de 2 à 4 h, agent IA autonome d'Apple, essaims de 32 agents Opus chez Replit, Tool Retrieval et contrôle d'ordinateur de Gemini sur Mac, chaos loop de Claude Docs et FastFrames d'Apple.
 - **19 novembre 2026** : édition mise à jour pour la période du 16 au 22 novembre 2026, avec 43 actualités incluant les nouveautés des 18 au 19 novembre : prix d'introduction en Bourse d'Anthropic fixé à 83 $ (cotation « ANT » le 19 novembre), GPT-6.2 Astra et Sol, Gemini 4 Neon, enquête pénale de l'Arizona sur les agents IA incontrôlés, sept modèles MAI et Copilot « nouvel OS du travail » à Microsoft Ignite, rachat d'Applied Compute par Palo Alto Networks (4,5 Md$), Jensen Huang prêt à revenir chez Nvidia, Gemini Tasks et alerte de l'AIE sur les émissions des data centers.
 - **17 novembre 2026** : première édition de la période du 16 au 22 novembre 2026, avec 26 actualités des 16 au 17 novembre couvrant 6 sources actives (TLDR AI, TLDR, Superhuman, Upmynt, AINews, Alpha Signal), à compléter en cours de semaine (minimum abaissé à 20 via `minArticles`). Semaine démarrée avec la pétition de plus de 160 000 signataires pour le retour de Jensen Huang chez Nvidia, ChatGPT Wallet, Perplexity à 1 Md$ de revenu récurrent, la plainte de la Californie contre OpenAI, le durcissement américain sur l'accès distant aux puces IA et Qwen4-Max.
