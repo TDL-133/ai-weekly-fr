@@ -4,7 +4,7 @@ Newsletter hebdomadaire des actualités IA en français, conçue par Dagorsey & 
 
 ## 📰 Dernière édition
 
-**Période :** 14 - 20 décembre 2026 (édition du 17 décembre, à compléter)
+**Période :** 14 - 20 décembre 2026 (édition finale du 21 décembre)
 
 [Voir la newsletter](./dist/archive/AI_Weekly_2026-12-14_to_2026-12-20.html)
 
@@ -99,6 +99,7 @@ Cette newsletter est générée avec l'aide de Claude (Anthropic) et conçue pou
 
 ## 🛠️ Mises à jour récentes
 
+- **21 décembre 2026** : édition finale pour la période du 14 au 20 décembre 2026, avec 54 actualités incluant les nouveautés des 18 au 19 décembre issues de 7 sources (TLDR AI, TLDR, Superhuman, Upmynt, Mozza Bytes, Alpha Signal, The Batch) : Claude Conjectures et 100 M$ de subventions d'Anthropic, Mistral 5 Nano/Flash, Quick Write de Claude (dictée en 60 langues), Inkling Interaction, Perplexity for Engineering, revenus partagés de Nvidia sur Vera Rubin 200, Qwen4-35B-A3B, report de l'appareil OpenAI/Jony Ive, levée de Physical Intelligence et rachat de Mimic par Black Forest Labs.
 - **17 décembre 2026** : première édition de la période du 14 au 20 décembre 2026, avec 36 actualités des 14 au 17 décembre issues de 5 sources actives (TLDR AI, TLDR, Superhuman, Alpha Signal, Upmynt) : GPT-6.3 Astra et Skydive d'OpenAI, nouvel agent Gemini, widgets Claude, preuve revendiquée de la conjecture de Beal, Gemini Titanium, Claude dans Outlook, DeepSeek V4.1 Flash, Lyria 4 et π1 de Physical Intelligence. Mozza Bytes sans numéro accessible.
 - **14 décembre 2026** : édition finale pour la période du 7 au 13 décembre 2026, avec 36 actualités issues de 6 sources (TLDR AI, TLDR, Superhuman, Upmynt, Mozza Bytes, Alpha Signal) : GPT-6.3 Astra d'OpenAI et son mode persistant, preuves mathématiques revendiquées par OpenAI, passage du risque de R&D IA d'Anthropic à « incertain », alerte de Brad Smith (Microsoft), Muse Charm de Meta, Nano Banana 3, Claude Duet, Colossus 3 de SpaceX.
 - **10 décembre 2026** : édition finale pour la période du 30 novembre au 6 décembre 2026, avec 62 actualités incluant les nouveautés des 4 au 6 décembre : Cognition à 78 Mds $, OpenAI en retard sur ses objectifs de revenu (50 Mds $ annualisés), bitcoin en baisse de 15 % après l'alerte de la NSA, Qwen 4 et MiniMax M4, Brain-LLM de Sabi, Claude sur Apple Watch, licences d'exportation chinoises pour les humanoïdes et les loups sinistres de Colossal.

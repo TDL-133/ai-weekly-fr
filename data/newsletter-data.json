@@ -24,6 +24,10 @@
     {
       "name": "Alpha Signal",
       "url": "https://alphasignal.ai/"
+    },
+    {
+      "name": "The Batch",
+      "url": "https://www.deeplearning.ai/the-batch/"
     }
   ],
   "categories": {
@@ -113,6 +117,28 @@
         "date": "15 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-15",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Anthropic publie Claude Conjectures : des dizaines de milliers de pistes en biologie et 100 M$ de subventions",
+        "url": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+        "description": "Des équipes d'agents Claude ont analysé des données génomiques publiques et fait émerger des dizaines de milliers de pistes de découvertes ; Anthropic en publie quelques centaines parmi les plus prometteuses (virus lisant l'ADN par groupes de 8 ou 16 lettres, nouvelle famille de récepteurs olfactifs, bactéries éditrices d'ADN). Un programme de 100 M$ de subventions finance les laboratoires académiques et à but non lucratif qui voudront les tester, avec 120 000 $ en numéraire et 100 000 $ de crédits Claude par conjecture.",
+        "source": "Superhuman",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Mistral dévoile Mistral 5 Nano et Flash, deux modèles open weight conçus avec Nvidia",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Mistral 5 Nano (95 Mds de paramètres dont 7 Mds actifs, tourne sur un seul H100, 0,105 $ le million de tokens en entrée) et Mistral 5 Flash (40,4 à l'Artificial Analysis Intelligence Index, 0,21 $/0,60 $ par million de tokens) égalent DeepSeek et Qwen avec un tiers de taille en moins. Contexte de 1 M de tokens, entrée image, licence MIT modifiée et poids sur Hugging Face.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
         "thirdPartyUrl": "",
         "officialUrl": ""
       }
@@ -225,6 +251,94 @@
         "date": "16 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-16",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Claude lance Quick Write : dictée vocale dans presque toutes les applis, en 60 langues",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "La fonction bêta Quick Write de l'application de bureau Claude (Mac, Windows, Linux) permet de dicter du texte dans presque n'importe quelle application ou site web, gratuitement sur tous les forfaits. La dictée passe à 60 langues et le mode vocal à 50 (contre 15), avec en plus la traduction en direct (Pro, Max, Ultra) et des tâches vocales comme créer une présentation.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Thinking Machines dévoile Inkling Interaction, un modèle temps réel qui voit, écoute et agit",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Inkling Interaction suit en continu ce que l'utilisateur voit, dit et fait, peut intervenir ou rester silencieux, et exécute des tâches en arrière-plan tout en continuant d'écouter et de parler. Le laboratoire pousse ainsi l'interaction multimodale en temps réel, à rebours des modèles qui attendent un tour de parole.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Perplexity lance Perplexity for Engineering, un agent de code local, distant et cloud",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Cet agent de programmation fonctionne sur la machine locale, sur des serveurs distants et dans le cloud, et fait entrer Perplexity sur le terrain de Claude Code et de Codex.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Nvidia veut partager les revenus de ses puces Vera Rubin 200 avec les clouds",
+        "url": "https://tldr.tech/tech/2026-12-18",
+        "description": "Nvidia demande aux fournisseurs de cloud des engagements pluriannuels sur Vera Rubin 200 et propose de prélever environ les 5 premiers dollars de l'heure de calcul, puis de partager le reste selon le prix facturé aux clients. Le dispositif ne concernerait d'abord que les livraisons hors États-Unis, mais pourrait s'étendre à certains déploiements américains.",
+        "source": "TLDR",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Alibaba publie Qwen4-35B-A3B : le meilleur modèle open weight sous 40 Mds de paramètres, utilisable sur portable",
+        "url": "https://info.deeplearning.ai/openai-bounces-back-qwen4-goes-local-geminis-live-model-rsi-in-action-2",
+        "description": "Ce modèle Apache 2.0 (35 Mds de paramètres dont 3,8 Mds actifs) obtient 25 à l'Artificial Analysis Intelligence Index, devant Inkling 2 Mini (20) et Qwen3.8-27B (20), pour environ un sixième du coût par tâche de ce dernier. Sa table de 20,5 Mds de paramètres reste sur SSD : 18 Go de mémoire suffisent en 3 bits.",
+        "source": "The Batch",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://info.deeplearning.ai/openai-bounces-back-qwen4-goes-local-geminis-live-model-rsi-in-action-2",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenAI repousse la sortie de son premier appareil conçu avec Jony Ive",
+        "url": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+        "description": "Un an et demi après l'arrivée de Jony Ive, le produit, présenté comme une enceinte connectée, n'est toujours pas prêt. Le retard est gênant avant l'introduction en Bourse attendue début 2027, alors qu'Anthropic a déjà ouvert le marché et que Meta a pris de l'avance avec Muse Charm.",
+        "source": "Superhuman",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Physical Intelligence lèverait 1,5 Md$ à 20,6 Mds$ de valorisation après le lancement de π1",
+        "url": "https://www.superhuman.ai/p/robotics-special-physical-intelligence-launches-new-model",
+        "description": "Selon la newsletter, la start-up de robotique aurait levé 1,5 Md$ et son modèle π1 aurait porté l'horizon de tâche de 39 secondes à près de 7 minutes sur 10 000 essais menés par l'entreprise. Les résultats sont auto-déclarés, mais les investisseurs misent sur l'arrivée du cerveau robotique généraliste.",
+        "source": "Superhuman",
+        "date": "19 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/robotics-special-physical-intelligence-launches-new-model",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Black Forest Labs rachète le suisse Mimic Robotics pour viser les usines occidentales",
+        "url": "https://www.superhuman.ai/p/robotics-special-physical-intelligence-launches-new-model",
+        "description": "Le créateur des modèles d'image FLUX acquiert Mimic Robotics dans une opération à neuf chiffres afin de combiner modèles visuels et bras robotisés (assemblage, emballage, câblage). Les déploiements en usine serviront à produire les rares données d'entraînement de l'IA physique, avec l'ambition de réduire la dépendance à la Chine.",
+        "source": "Superhuman",
+        "date": "19 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/robotics-special-physical-intelligence-launches-new-model",
         "thirdPartyUrl": "",
         "officialUrl": ""
       }
@@ -425,6 +539,94 @@
         "date": "16 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-16",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Meta publie Muse Realtime Voice pour créer des agents vocaux",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Ce modèle parole-à-parole maintient la conversation pendant qu'un modèle texte Muse, ou l'agent du développeur, travaille en arrière-plan.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Grok 4.8 attendu la semaine prochaine, Grok 4.9 dans trois à quatre semaines",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Selon une annonce relayée par TLDR AI, Grok 4.8 sortira la semaine prochaine avec des progrès majeurs sur Grok 4.7, suivi de Grok 4.9. Le modèle suivant (1,7T de paramètres, en phase de RL) commencerait son entraînement le 24 décembre avec un contexte doublé.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "ChatY2K : un modèle entraîné uniquement sur des données jusqu'au 31 décembre 1999",
+        "url": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+        "description": "General Reasoning lance ChatY2K, un modèle « point-in-time » qui ignore tout après 1999 et sert à tester si les LLM peuvent découvrir de nouvelles idées avec une information limitée. L'interface imite AOL Instant Messenger.",
+        "source": "Superhuman",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/claude-uncovers-tens-of-thousands-of-potential-scientific-discoveries",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Salesforce débute en tête de l'Artificial Analysis Decision Index v2.1 avec Koa Decisions",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Koa Decisions, modèle de décision propriétaire accessible en préversion via l'API Agentforce Labs, obtient 81 et prend la première place du classement.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Étude : 13,7 % des pull requests d'agents sont ensuite corrigées, contre 7 % pour les humains",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "L'écart s'explique en grande partie par la taille : 29 % des PR d'agents dépassent 500 lignes, contre 15 % pour celles des humains. Seul un tiers est relu par un humain, sans effet significatif sur les défauts, alors que la réussite de la CI les réduit légèrement.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Devin compare Gemini 4 Neon et Opus 5.5 : à benchmarks proches, une meilleure expérience avec Neon",
+        "url": "https://tldr.tech/ai/2026-12-18",
+        "description": "Dans son harnais, Devin observe avec Neon plus de tâches terminées, moins de frustration et moins de débordements de périmètre, tandis qu'Opus 5.5 reste meilleur en vérification et en interface. Un argument pour des architectures multi-modèles.",
+        "source": "TLDR AI",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-18",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Google lance Gemini 4 Live et Gemini 4 Live Translate",
+        "url": "https://info.deeplearning.ai/openai-bounces-back-qwen4-goes-local-geminis-live-model-rsi-in-action-2",
+        "description": "Gemini 4 Live commence à parler en 0,39 s (deuxième des 16 modèles testés) avec des niveaux de réflexion réglables, mais se classe quatrième à l'indice parole-à-parole d'Artificial Analysis. Gemini 4 Live Translate traduit en direct dans plus de 70 langues.",
+        "source": "The Batch",
+        "date": "18 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://info.deeplearning.ai/openai-bounces-back-qwen4-goes-local-geminis-live-model-rsi-in-action-2",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Kodiak lance des livraisons autonomes quotidiennes pour IKEA sur 350 km au Texas",
+        "url": "https://www.superhuman.ai/p/robotics-special-physical-intelligence-launches-new-model",
+        "description": "Première opération commerciale interétatique de Kodiak sans conducteur, sur 219 miles d'autoroute. Tesla a par ailleurs déposé la première des trois autorisations restantes pour des robotaxis payants à San Francisco.",
+        "source": "Superhuman",
+        "date": "19 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/robotics-special-physical-intelligence-launches-new-model",
         "thirdPartyUrl": "",
         "officialUrl": ""
       }
