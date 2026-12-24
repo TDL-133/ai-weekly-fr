@@ -4,9 +4,9 @@ Newsletter hebdomadaire des actualités IA en français, conçue par Dagorsey & 
 
 ## 📰 Dernière édition
 
-**Période :** 14 - 20 décembre 2026 (édition finale du 21 décembre)
+**Période :** 21 - 27 décembre 2026 (édition du 24 décembre, à compléter)
 
-[Voir la newsletter](./dist/archive/AI_Weekly_2026-12-14_to_2026-12-20.html)
+[Voir la newsletter](./dist/archive/AI_Weekly_2026-12-21_to_2026-12-27.html)
 
 ## 📊 Contenu
 
@@ -99,6 +99,7 @@ Cette newsletter est générée avec l'aide de Claude (Anthropic) et conçue pou
 
 ## 🛠️ Mises à jour récentes
 
+- **24 décembre 2026** : première édition de la période du 21 au 27 décembre 2026, avec 39 actualités des 21 au 24 décembre issues de 4 sources actives (TLDR AI, TLDR, Superhuman, Upmynt) : Claude Opus 5.6 et Sonnet 5.6, programme OpenAI Voyager et GPT-Ada, restriction d'Anthropic sur la recherche en pré-entraînement et boycott « declaude », rapport METR, loi américaine de traçage des puces, GPT-Live-1.2, Mistral Discovery, Muse Network de Meta. Mozza Bytes, Alpha Signal et The Batch sans nouveau numéro accessible.
 - **21 décembre 2026** : édition finale pour la période du 14 au 20 décembre 2026, avec 54 actualités incluant les nouveautés des 18 au 19 décembre issues de 7 sources (TLDR AI, TLDR, Superhuman, Upmynt, Mozza Bytes, Alpha Signal, The Batch) : Claude Conjectures et 100 M$ de subventions d'Anthropic, Mistral 5 Nano/Flash, Quick Write de Claude (dictée en 60 langues), Inkling Interaction, Perplexity for Engineering, revenus partagés de Nvidia sur Vera Rubin 200, Qwen4-35B-A3B, report de l'appareil OpenAI/Jony Ive, levée de Physical Intelligence et rachat de Mimic par Black Forest Labs.
 - **17 décembre 2026** : première édition de la période du 14 au 20 décembre 2026, avec 36 actualités des 14 au 17 décembre issues de 5 sources actives (TLDR AI, TLDR, Superhuman, Alpha Signal, Upmynt) : GPT-6.3 Astra et Skydive d'OpenAI, nouvel agent Gemini, widgets Claude, preuve revendiquée de la conjecture de Beal, Gemini Titanium, Claude dans Outlook, DeepSeek V4.1 Flash, Lyria 4 et π1 de Physical Intelligence. Mozza Bytes sans numéro accessible.
 - **14 décembre 2026** : édition finale pour la période du 7 au 13 décembre 2026, avec 36 actualités issues de 6 sources (TLDR AI, TLDR, Superhuman, Upmynt, Mozza Bytes, Alpha Signal) : GPT-6.3 Astra d'OpenAI et son mode persistant, preuves mathématiques revendiquées par OpenAI, passage du risque de R&D IA d'Anthropic à « incertain », alerte de Brad Smith (Microsoft), Muse Charm de Meta, Nano Banana 3, Claude Duet, Colossus 3 de SpaceX.
