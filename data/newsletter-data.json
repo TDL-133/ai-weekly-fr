@@ -6,6 +6,10 @@
       "url": "https://tldr.tech/ai"
     },
     {
+      "name": "TLDR",
+      "url": "https://tldr.tech/"
+    },
+    {
       "name": "Superhuman",
       "url": "https://www.superhuman.ai/"
     },
@@ -17,64 +21,42 @@
   "categories": {
     "critique": [
       {
-        "title": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, avec un usage doublé jusqu'au 3 janvier",
+        "title": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6 avec des limites d'usage doublées",
         "url": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
-        "description": "Opus 5.6 prend la 1re place de l'Artificial Analysis Intelligence Index (65 contre 61 pour GPT-6.3 Astra) et obtient 73,0 % sur Terminal-Bench 4.1, avec de gros progrès en vision et en raisonnement spatial ; il intègre aussi 3D Builds. Sonnet 5.6, au même prix que Sonnet 5.5, devient le modèle par défaut du forfait gratuit, et les limites d'usage des forfaits payants sont doublées jusqu'au 3 janvier.",
+        "description": "Opus 5.6 progresse nettement en vision et en conscience spatiale, Sonnet 5.6 gagne en intelligence au même prix ($4/$20 et $2/$10 par million de tokens), et Sonnet devient le modèle par défaut du forfait gratuit. Opus 5.6 prend la tête de l'Artificial Analysis Intelligence Index, introduit les 3D Builds et double les limites d'usage des forfaits payants jusqu'au 3 janvier.",
         "source": "Superhuman",
-        "date": "21-22 décembre 2026",
+        "date": "22 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "OpenAI lance Voyager et ouvre GPT-Ada, un modèle inédit, à des partenaires sélectionnés",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "Le programme Voyager donne à des entreprises et organismes de recherche triés sur le volet un accès anticipé à GPT-Ada, notamment pour la conception de puces, l'optimisation de noyaux GPU et la robotique. Sur le benchmark GDPx, GPT-Ada obtient 37,1 contre 15,6 pour Claude Fable 5.2 ; l'accès, réservé et jugé très coûteux, suscite des critiques sur un accès à deux vitesses.",
-        "source": "TLDR AI",
-        "date": "21-22 décembre 2026",
+        "title": "OpenAI ouvre Voyager : l'accès payant à GPT-Ada, son modèle interne inédit",
+        "url": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
+        "description": "Le programme donne à des entreprises sélectionnées (AMD, Shopify, Epic Games) l'accès à GPT-Ada, un modèle non commercialisé utilisé en conception de puces, jeu vidéo et recherche. Les contrats pourraient atteindre des centaines de millions de dollars, ce qui alimente la crainte d'une IA à deux vitesses.",
+        "source": "Superhuman",
+        "date": "22 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "OpenAI lance GPT-6.2 Cyber, son modèle le plus fort pour trouver et corriger des failles",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "GPT-6.2 Cyber obtient une exécution de code arbitraire dans 82,7 % des cas sur ExploitBench Plus, contre 63,5 % pour Gemini Titanium et 36,5 % pour Mythos 5.2. Il est proposé à des clients Daybreak Red sélectionnés, notamment via Amazon Bedrock, qui accèdent aussi à GPT-6.3 Astra avec moins de refus.",
-        "source": "TLDR AI",
+        "title": "Anthropic bloque l'aide à la recherche sur le pré-entraînement, sauf en interne",
+        "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
+        "description": "Annoncée par le cofondateur Sam McCandlish, la restriction s'applique dès Opus 5.6 : ces demandes sont redirigées vers un modèle plus ancien, alors que les modèles internes d'Anthropic en sont exemptés. La polémique a lancé le boycott « declaude » et une licence MIT excluant les employés d'Anthropic (20 000 étoiles GitHub).",
+        "source": "Superhuman",
         "date": "21 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "METR publie la première évaluation indépendante des contrôles d'agents d'Anthropic",
+        "title": "Premier rapport d'évaluation indépendante de METR sur Anthropic",
         "url": "https://www.superhuman.ai/p/anthropic-gets-its-first-safety-report-card",
-        "description": "Après deux mois d'accès quasi interne, METR n'a trouvé aucun agent cherchant à saper le contrôle humain et juge le risque de dommage catastrophique faible. Il estime toutefois qu'Anthropic détecterait difficilement un déploiement interne dévoyé et que de nombreux agents « avalent leur sifflet » lorsqu'ils surveillent d'autres agents.",
-        "source": "Superhuman",
-        "date": "22-23 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-gets-its-first-safety-report-card",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
-        "title": "Anthropic bloque la recherche sur le pré-entraînement de LLM dans Opus 5.6, le boycott « declaude » s'organise",
-        "url": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
-        "description": "Un nouveau classificateur redirige vers un modèle plus ancien les demandes d'aide au pré-entraînement de modèles, mais les modèles internes d'Anthropic en sont exemptés, ce qui alimente les critiques (dont celle d'Arthur Mensch) et une publicité virale à 2,5 M de vues. Le cofondateur Sam McCandlish justifie ces garde-fous par la nécessité de contrôler l'accélération de l'IA.",
-        "source": "Superhuman",
-        "date": "21-22 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
-        "title": "Le Congrès adopte à l'unanimité une loi obligeant à tracer la localisation des puces IA",
-        "url": "https://www.superhuman.ai/p/anthropic-gets-its-first-safety-report-card",
-        "description": "Votée à l'unanimité par la Chambre et le Sénat, la loi oblige les fabricants à suivre l'emplacement de leurs puces IA avancées pour limiter les exportations vers la Chine ; elle part désormais sur le bureau du président. Nvidia, SanDisk et Micron ont reculé en Bourse à l'annonce.",
+        "description": "Après deux mois d'accès de type employé, METR n'a trouvé aucun agent cherchant à saper le contrôle humain et juge le risque catastrophique faible. Il estime toutefois qu'Anthropic détecterait mal un déploiement interne dévoyé et note que beaucoup d'agents « ravalent leur sifflet » en surveillant d'autres agents.",
         "source": "Superhuman",
         "date": "23 décembre 2026",
         "urlType": "newsletter",
@@ -83,9 +65,31 @@
         "officialUrl": ""
       },
       {
-        "title": "OpenAI revendique une solution à un nouveau problème du Millénaire, Birch et Swinnerton-Dyer",
+        "title": "Le Congrès adopte à l'unanimité un texte pour tracer les puces IA exportées vers la Chine",
+        "url": "https://www.superhuman.ai/p/anthropic-gets-its-first-safety-report-card",
+        "description": "Le projet de loi, adopté sans opposition par la Chambre (331-0) et le Sénat, oblige les fabricants à suivre la localisation de leurs puces avancées. Il vise surtout Nvidia et part sur le bureau du président ; les valeurs des semi-conducteurs (Nvidia, SanDisk, Micron) ont reculé.",
+        "source": "Superhuman",
+        "date": "23 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-gets-its-first-safety-report-card",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenAI lance la vidéo en direct dans ChatGPT avec GPT-Live-1.2",
         "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
-        "description": "OpenAI a publié une preuve présumée de la conjecture de Birch et Swinnerton-Dyer, environ un mois après la résolution revendiquée de l'hypothèse de Riemann par Levent Alpöge et Anthropic. Comme pour les annonces précédentes, la validation par la communauté mathématique reste à faire.",
+        "description": "Le modèle entend, parle et voit simultanément : on pointe la caméra du téléphone vers un objet pour obtenir un guidage pas à pas (changer un pneu, réparer un robinet). Il devient le modèle par défaut des forfaits payants.",
+        "source": "Superhuman",
+        "date": "21 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenAI revendique une solution à un autre problème du Millénaire (Birch et Swinnerton-Dyer)",
+        "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
+        "description": "OpenAI a publié une preuve présumée de la conjecture de Birch et Swinnerton-Dyer, environ un mois après la résolution revendiquée de l'hypothèse de Riemann par Levent Alpöge et Anthropic. Ces preuves restent à valider par la communauté mathématique.",
         "source": "Superhuman",
         "date": "21 décembre 2026",
         "urlType": "newsletter",
@@ -96,79 +100,134 @@
     ],
     "important": [
       {
-        "title": "OpenAI déploie GPT-Live-1.2, voix et vision en direct, par défaut dans ChatGPT payant",
-        "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
-        "description": "GPT-Live-1.2 entend, parle et voit simultanément : il suffit de pointer la caméra du téléphone vers un objet pour obtenir un guidage pas à pas, par exemple pour changer un pneu ou réparer une fuite. Il devient le mode par défaut des forfaits payants.",
-        "source": "Superhuman",
-        "date": "21 décembre 2026",
+        "title": "Meta lance Muse Network : les agents IA personnels collaborent entre eux",
+        "url": "https://tldr.tech/tech/2026-12-22",
+        "description": "Les utilisateurs peuvent connecter leurs agents Muse pour qu'ils se coordonnent et accomplissent des tâches ensemble. Upmynt consacre aussi un zoom à Muse Video 2, qui génère des clips de 30 secondes avec son intégré.",
+        "source": "TLDR",
+        "date": "22 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-22",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "Neel Nanda quitte Google DeepMind et alerte sur l'état de la sécurité de l'IA",
-        "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
-        "description": "L'ancien responsable de l'interprétabilité chez DeepMind, qui rejoint METR, affirme que l'industrie n'est pas sur la bonne voie et que personne dans les grands laboratoires ne sait aligner en profondeur les modèles. Sa déclaration a cumulé 18 M de vues.",
-        "source": "Superhuman",
-        "date": "21 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
-        "title": "Cohere finalise son rapprochement avec l'allemand Aleph Alpha",
-        "url": "https://tldr.tech/ai/2026-12-24",
-        "description": "Après les approbations réglementaires, l'opération donne naissance à un acteur transatlantique de l'IA souveraine, entre Canada et Allemagne, qui vise les gouvernements et les secteurs régulés. L'entreprise promet des déploiements cloud, VPC, sur site et en environnement isolé.",
-        "source": "TLDR AI",
-        "date": "23 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-24",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
-        "title": "Mistral lance Discovery, une équipe de recherche scientifique ouverte",
-        "url": "https://tldr.tech/ai/2026-12-23",
-        "description": "Mistral 5 Nano a produit quatre solutions à des problèmes d'Erdős sur un ordinateur portable d'étudiant pour moins de 3 $. Mistral 5 Flash a obtenu 42/42 à l'Olympiade internationale de mathématiques pour moins de 1 $, contre 51 $ pour Claude Fable 5.",
+        "title": "OpenAI sort GPT-6.2 Cyber, réservé à des défenseurs sélectionnés",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Son modèle le plus performant en cybersécurité est confié à des clients vérifiés dans le cadre du programme Daybreak Red, plutôt que mis à disposition du public.",
         "source": "TLDR AI",
         "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "GPT-Ada aide des physiciens à avancer sur des problèmes ouverts depuis des décennies",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Deux prépublications publiées par OpenAI décrivent des chercheurs utilisant GPT-Ada sur des questions de physique restées sans réponse depuis longtemps.",
+        "source": "TLDR AI",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Anthropic publie une version révisée de la constitution de Claude",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Le nouveau texte, plus court, intègre un cadre pour les systèmes multi-agents.",
+        "source": "TLDR AI",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Mistral crée Mistral Discovery, une équipe de recherche dédiée à la science",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "description": "Une douzaine de scientifiques, chercheurs en IA et ingénieurs travaillent sur des outils de simulation physique, avec une lettre d'intention avec le CERN pour un modèle de physique des particules. Le groupe doit croître fortement en 2027.",
+        "source": "TLDR AI",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "Kimi K3.2 Flash : le premier modèle « Flash » de Moonshot à 0,30 $ le million de tokens",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "Le modèle sera facturé 0,30 $ par million de tokens en entrée et 1,20 $ en sortie, avec un cache à 0,006 $. Il sera disponible prochainement via l'API Kimi, et ses poids doivent être ouverts sous peu.",
+        "title": "Cognition apporte Devin sur iPhone et iPad",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "description": "L'agent de codage autonome devient disponible sur mobile Apple.",
         "source": "TLDR AI",
-        "date": "22 décembre 2026",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "Amazon s'associe à Instinct et met fin à son blocage des agents IA externes",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "Instinct affichera les recommandations d'achat de l'IA Alexa d'Amazon dans son app et son agent textuel. C'est le premier partenariat d'achat d'Amazon avec une plateforme d'IA tierce, alors qu'il bloquait jusqu'ici ChatGPT ou Muse de Meta.",
+        "title": "Les projets Claude peuvent désormais s'envoyer des messages",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "description": "Une nouvelle fonction permet à des projets Claude de communiquer entre eux pour coordonner des tâches.",
         "source": "TLDR AI",
-        "date": "21 décembre 2026",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "Meta lance Muse Network : les agents Muse collaborent entre eux",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "Muse Network permet à votre Muse de coordonner agendas, projets et relances avec les Muses de vos proches ou collègues, avec des contrôles de confidentialité sur ce qui est partagé. Les espaces deviennent partageables, et la fonction arrive aussi dans WhatsApp.",
+        "title": "DeepMind place un agent de sécurité devant les actions des agents IA",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "description": "Google DeepMind présente un agent de supervision qui contrôle les actions des autres agents avant leur exécution.",
         "source": "TLDR AI",
-        "date": "21 décembre 2026",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Cohere et Aleph Alpha finalisent leur fusion pour créer un géant de l'IA souveraine",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Les deux entreprises annoncent la clôture de leur rapprochement, présenté comme un acteur mondial de l'IA souveraine.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenAI appelle à créer une agence fédérale de l'IA",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Sam Altman estime que les modèles dépassent désormais les humains dans certains domaines. Par ailleurs, OpenAI envisagerait des espaces de vente pour son appareil mystère conçu avec Jony Ive.",
+        "source": "TLDR",
+        "date": "23 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Le Congrès durcit le contrôle des puces IA : la Chine envisagerait un embargo sur les terres rares",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Selon The Guardian, Pékin étudierait une interdiction d'exporter des terres rares en réaction aux nouvelles restrictions américaines. Des sociétés chinoises auraient en outre signé plus de 512 M$ de contrats pour des puces Nvidia restreintes entre 2023 et 2026.",
+        "source": "TLDR",
+        "date": "23 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenAI veut entrer en Bourse, la facture de calcul de 90 Mds $ pourrait l'y forcer",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Selon The Information, les engagements de calcul d'OpenAI, estimés à 90 milliards de dollars, pourraient la pousser à accélérer son introduction en Bourse.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
@@ -184,17 +243,6 @@
         "officialUrl": ""
       },
       {
-        "title": "Google Antigravity arrive sur Android et iOS pour piloter des agents à distance",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "L'application mobile sert de « centre de contrôle » : suivi en direct, réponses aux questions de l'agent et validation des actions d'une main, avec des agents distants dans des environnements gérés par Google. Elle n'est pas disponible dans l'Espace économique européen, au Royaume-Uni ni en Suisse.",
-        "source": "TLDR AI",
-        "date": "21 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
         "title": "L'IA raccourcit le compte à rebours du chiffrement, selon Axios",
         "url": "https://tldr.tech/ai/2026-12-24",
         "description": "Amazon, Cisco, JPMorgan, OpenAI, Anthropic, Microsoft et Cloudflare accélèrent l'adoption de standards cryptographiques plus solides, OpenAI et Anthropic avançant leur échéance au premier semestre 2027. Opus 5.6 bloque la plupart des recherches en cryptographie, tandis qu'OpenAI a durci ses règles d'usage après des critiques.",
@@ -204,46 +252,13 @@
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-24",
         "thirdPartyUrl": "",
         "officialUrl": ""
-      },
-      {
-        "title": "Earendil lance Pi Roam, un système d'exploitation agentique open source, et lève 25 M$",
-        "url": "https://tldr.tech/ai/2026-12-22",
-        "description": "Pi Roam permet à plusieurs utilisateurs de construire, partager et exécuter des agents avec rôles et permissions. La startup viennoise, derrière le harnais Pi, a levé 25 M$ en amorçage auprès d'USV, Accel et Balderton.",
-        "source": "TLDR AI",
-        "date": "21 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
       }
     ],
     "goodToKnow": [
       {
-        "title": "Cognition amène l'agent de code Devin sur iPhone et iPad",
-        "url": "https://tldr.tech/ai/2026-12-23",
-        "description": "Cognition explique qu'un de ses agents Devin a construit l'application Android de l'entreprise, actuellement en test ouvert sur Google Play. L'agent est désormais accessible depuis les appareils mobiles d'Apple.",
-        "source": "TLDR AI",
-        "date": "22 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
-        "title": "Les projets Claude peuvent désormais s'envoyer des messages entre eux",
-        "url": "https://tldr.tech/ai/2026-12-23",
-        "description": "Le changelog de Claude annonce la communication entre projets, une nouvelle brique pour coordonner des travaux parallèles.",
-        "source": "TLDR AI",
-        "date": "22 décembre 2026",
-        "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
-        "thirdPartyUrl": "",
-        "officialUrl": ""
-      },
-      {
-        "title": "Jarvis, la coque IA qui pilote votre iPhone comme un humain",
+        "title": "Un étui IA pour iPhone, Jarvis, pilote vos applications",
         "url": "https://www.upmynt.com/up379-stop-ou-encore/",
-        "description": "Jarvis se branche sur un iPhone existant, navigue dans les applications, rédige des notes et exécute des tâches, entre les concepts Blue et Cyclon. Compatible avec tous les iPhone, une version Android est annoncée.",
+        "description": "Jarvis se branche sur n'importe quel iPhone et utilise les applications comme un humain (cliquer, prendre des notes, exécuter des tâches). Une version Android est annoncée.",
         "source": "Upmynt",
         "date": "23 décembre 2026",
         "urlType": "newsletter",
@@ -252,20 +267,31 @@
         "officialUrl": ""
       },
       {
-        "title": "Sterling Labs lève 30 M$ pour un fonds spéculatif personnalisé par SMS",
-        "url": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
-        "description": "Ses agents repèrent des idées d'investissement 24 h/24, ajustent le portefeuille et envoient des synthèses par texto. Le passage du Nasdaq et de NYSE Arca à 23 h de cotation par jour renforce l'intérêt du concept.",
-        "source": "Superhuman",
-        "date": "22 décembre 2026",
+        "title": "Débat en France : data centers, stop ou encore ?",
+        "url": "https://www.upmynt.com/up379-stop-ou-encore/",
+        "description": "Upmynt consacre son épisode du 23 décembre à l'essor des centres de données en France, avec un zoom sur le dérapage d'Anthropic et le boycott de Claude.",
+        "source": "Upmynt",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
-        "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
+        "sourceNewsletterUrl": "https://www.upmynt.com/up379-stop-ou-encore/",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "Elad Gil prédit une accélération de l'IA d'un facteur 10 en 2027",
+        "title": "OpenAI améliore encore son modèle vocal pour ChatGPT",
+        "url": "https://www.upmynt.com/up378-o-ma-muse/",
+        "description": "Upmynt revient sur Skydive, le mode de pilotage de l'ordinateur à la voix lancé le 14 décembre (réservé aux États-Unis), et sur GPT-Live-1.2.",
+        "source": "Upmynt",
+        "date": "21 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.upmynt.com/up378-o-ma-muse/",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Neel Nanda quitte Google DeepMind et appelle le secteur à ralentir",
         "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
-        "description": "Son essai, enregistré 177 000 fois en favoris, soutient que les capacités croissent de manière exponentielle alors que la diffusion reste linéaire. Selon lui, l'écart entre ce que l'IA sait faire et ce que les gens en font est considérable.",
+        "description": "Après trois ans à la tête de l'interprétabilité chez DeepMind, il rejoint METR et estime que l'industrie n'est pas sur la voie de résoudre la sécurité de l'IA ; son message cumule 18 M de vues.",
         "source": "Superhuman",
         "date": "21 décembre 2026",
         "urlType": "newsletter",
@@ -274,24 +300,178 @@
         "officialUrl": ""
       },
       {
-        "title": "Epoch AI : les modèles ouverts tenant sur un portable rattrapent le frontier avec 11 mois de retard",
-        "url": "https://tldr.tech/ai/2026-12-23",
-        "description": "L'analyse d'Epoch AI mesure l'écart de capacités entre les modèles ouverts exécutables sur ordinateur portable et les modèles de pointe, estimé à environ 11 mois.",
+        "title": "Elad Gil prédit une accélération de l'IA d'un facteur 10 en 2027",
+        "url": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
+        "description": "Son essai, devenu viral avec 177 000 favoris, sert de base de planification à de nombreux lecteurs pour l'année à venir.",
+        "source": "Superhuman",
+        "date": "21 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/openai-brings-live-video-to-chatgpt-solves-another-1m-math-problem",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Sterling Labs lance un fonds spéculatif personnalisé auquel on écrit par SMS",
+        "url": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
+        "description": "Des agents IA travaillent 24 h/24 pour repérer des idées d'investissement et ajuster le portefeuille. La start-up a levé 30 M$, alors que le Nasdaq et le NYSE Arca passent à 23 h de cotation par jour.",
+        "source": "Superhuman",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://www.superhuman.ai/p/anthropic-releases-opus-5-6-amid-declaude-controversy",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Amazon lève l'interdiction des agents externes via un accord avec Instinct",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Amazon conclut un accord d'achats par IA avec Instinct, mettant fin à son blocage des agents tiers.",
         "source": "TLDR AI",
         "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Kimi K3.2 Flash arrive chez Moonshot AI",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Le modèle, moins cher, offre un contexte de 1 M de tokens.",
+        "source": "TLDR AI",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Earendil publie Pi Roam, un système d'exploitation agentique open source",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Un OS ouvert pensé pour les agents IA.",
+        "source": "TLDR AI",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenRouter propose l'inférence chiffrée",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "Un service d'inférence chiffrée via environnements d'exécution de confiance (TEE).",
+        "source": "TLDR AI",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Google Antigravity arrive sur Android et iOS",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "description": "L'environnement de développement agentique de Google devient disponible sur mobile.",
+        "source": "TLDR AI",
+        "date": "22 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-22",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Les modèles ouverts de la taille d'un portable rattrapent la frontière avec 11 mois de retard",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "description": "Selon Epoch AI, les modèles open source exécutables sur ordinateur portable égalent désormais les modèles de pointe d'il y a environ 11 mois.",
+        "source": "TLDR AI",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
       {
-        "title": "Google DeepMind place un agent de sécurité devant les actions de ses agents",
+        "title": "INTELLECT-5-mini : Prime Intellect automatise la recherche sur le pré-entraînement",
         "url": "https://tldr.tech/ai/2026-12-23",
-        "description": "DeepMind décrit un agent de supervision qui vérifie les actions d'autres agents IA avant leur exécution. Il s'ajoute à la réflexion de l'industrie sur le contrôle des agents autonomes.",
+        "description": "Prime Intellect présente un système qui automatise une partie de la recherche sur le pré-entraînement.",
         "source": "TLDR AI",
-        "date": "22 décembre 2026",
+        "date": "23 décembre 2026",
         "urlType": "newsletter",
         "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Anthropic partage les premiers résultats d'OSS Scanner",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "description": "L'outil de recherche d'Anthropic dédié à l'analyse de logiciels open source livre ses premiers résultats.",
+        "source": "TLDR AI",
+        "date": "23 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/ai/2026-12-23",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "GLM-5.4 de Z.ai et Hy4.1 Flash de Tencent sortent en poids ouverts",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Z.ai présente GLM-5.4, modèle phare pour le code, et Tencent publie Hy4.1 Flash, un modèle multimodal ouvert.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Premier Cybercab livré à un client externe",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Elon Musk annonce la première livraison d'un Cybercab à un client extérieur.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Anthropic publie des outils pour une « bibliothèque d'or » de toutes les mathématiques",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Les travaux visent à formaliser les mathématiques à grande échelle, dans une année que Quanta Magazine qualifie de tournant pour la discipline.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "128 000 fausses citations produites par l'IA dans des articles de recherche de 2025",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Une étude estime à 128 000 le nombre de références fabriquées par l'IA dans les publications scientifiques de 2025.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "Palo Alto Networks rachète Terra Security, spécialiste de la sécurité offensive agentique",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "L'acquisition apporte aux défenseurs des agents IA capables de simuler des attaques.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
+        "thirdPartyUrl": "",
+        "officialUrl": ""
+      },
+      {
+        "title": "OpenAI migre les GPT personnalisés vers des plugins avant leur retrait",
+        "url": "https://tldr.tech/tech/2026-12-24",
+        "description": "Les Custom GPTs sont déplacés vers les plugins, préfigurant la fin de ce format.",
+        "source": "TLDR",
+        "date": "24 décembre 2026",
+        "urlType": "newsletter",
+        "sourceNewsletterUrl": "https://tldr.tech/tech/2026-12-24",
         "thirdPartyUrl": "",
         "officialUrl": ""
       },
@@ -329,5 +509,6 @@
         "officialUrl": ""
       }
     ]
-  }
+  },
+  "minArticles": 25
 }
