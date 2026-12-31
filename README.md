@@ -4,9 +4,9 @@ Newsletter hebdomadaire des actualités IA en français, conçue par Dagorsey & 
 
 ## 📰 Dernière édition
 
-**Période :** 21 - 27 décembre 2026 (édition finale du 28 décembre)
+**Période :** 28 décembre 2026 - 3 janvier 2027 (première édition du 31 décembre)
 
-[Voir la newsletter](./dist/archive/AI_Weekly_2026-12-21_to_2026-12-27.html)
+[Voir la newsletter](./dist/archive/AI_Weekly_2026-12-28_to_2027-01-03.html)
 
 ## 📊 Contenu
 
@@ -99,6 +99,7 @@ Cette newsletter est générée avec l'aide de Claude (Anthropic) et conçue pou
 
 ## 🛠️ Mises à jour récentes
 
+- **31 décembre 2026** : première édition de la période du 28 décembre 2026 au 3 janvier 2027, avec 26 actualités des 28 au 30 décembre issues de 3 sources actives (TLDR AI, Superhuman, Upmynt) : vol de code Gemini 4 chez Google, scanner caché retiré de Claude Desktop, loi américaine sur les puces IA, intrusion dans les sandboxes Vibe de Mistral, polémique sur Opus 5.6, Bedrock Managed Agents pour OpenAI.
 - **28 décembre 2026** : édition finale pour la période du 21 au 27 décembre 2026, avec 44 actualités (TLDR AI, TLDR, Superhuman, Upmynt) : ajout du compte à rebours du chiffrement face à l'IA (Axios), de Muse Video 2 de Meta, du modèle bouclé de Grok 4.8, des « Claude Conjectures » et de Pangram 4.2 aux 39 actualités de l'édition du 24 décembre.
 - **24 décembre 2026** : première édition de la période du 21 au 27 décembre 2026, avec 39 actualités des 21 au 24 décembre issues de 4 sources actives (TLDR AI, TLDR, Superhuman, Upmynt) : Claude Opus 5.6 et Sonnet 5.6, programme OpenAI Voyager et GPT-Ada, restriction d'Anthropic sur la recherche en pré-entraînement et boycott « declaude », rapport METR, loi américaine de traçage des puces, GPT-Live-1.2, Mistral Discovery, Muse Network de Meta. Mozza Bytes, Alpha Signal et The Batch sans nouveau numéro accessible.
 - **21 décembre 2026** : édition finale pour la période du 14 au 20 décembre 2026, avec 54 actualités incluant les nouveautés des 18 au 19 décembre issues de 7 sources (TLDR AI, TLDR, Superhuman, Upmynt, Mozza Bytes, Alpha Signal, The Batch) : Claude Conjectures et 100 M$ de subventions d'Anthropic, Mistral 5 Nano/Flash, Quick Write de Claude (dictée en 60 langues), Inkling Interaction, Perplexity for Engineering, revenus partagés de Nvidia sur Vera Rubin 200, Qwen4-35B-A3B, report de l'appareil OpenAI/Jony Ive, levée de Physical Intelligence et rachat de Mimic par Black Forest Labs.
